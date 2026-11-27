@@ -16,6 +16,7 @@ export default function PersonalPage() {
       <Benefit />
       <PersonalAccount />
       {/* <Payment /> */}
+      {/* <Payment /> */}
        <CTA />
       <Footer />
     </>
