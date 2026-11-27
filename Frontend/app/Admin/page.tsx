@@ -275,7 +275,7 @@ export default function AdminOverview() {
                                     <circle key={r} cx="200" cy="200" r={r} stroke="#ff7a3d" strokeOpacity={0.3 - i * 0.06} />
                                 ))}
                             </svg>
-                            <p className="relative text-sm text-[#b89a88]">Customer wallet balance</p>
+                            <p className="relative text-sm text-[#b89a88]">Customer wallet balances</p>
                             <p
                                 title={naira(stats.walletBalances)}
                                 className="relative mt-2 font-serif text-4xl font-semibold tabular-nums tracking-tight text-[#fbf3ec] sm:text-5xl"
