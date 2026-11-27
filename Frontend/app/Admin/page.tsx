@@ -275,7 +275,7 @@ export default function AdminOverview() {
                                     <circle key={r} cx="200" cy="200" r={r} stroke="#ff7a3d" strokeOpacity={0.3 - i * 0.06} />
                                 ))}
                             </svg>
-                            <p className="relative text-sm text-[#b89a88]">Customer wallet balances</p>
+                            <p className="relative text-sm text-[#b89a88]">Customer wallet balance</p>
                             <p
                                 title={naira(stats.walletBalances)}
                                 className="relative mt-2 font-serif text-4xl font-semibold tabular-nums tracking-tight text-[#fbf3ec] sm:text-5xl"
@@ -284,7 +284,7 @@ export default function AdminOverview() {
                                 {money(stats.walletBalances)}
                             </p>
                             <p className="relative mt-3 max-w-md text-sm text-[#8f7768]">
-                                <span className="font-bold text-3xl text-[#fbf3ec]">{stats.users.total.toLocaleString()}</span> customers hold in their wallets right now. Your
+                                What <span className="font-bold text-md text-[#fbf3ec]">{stats.users.total.toLocaleString()}</span> customers hold in their wallets right now. Your
                                 bank and provider funds should always cover this amount.
                             </p>
                         </section>
