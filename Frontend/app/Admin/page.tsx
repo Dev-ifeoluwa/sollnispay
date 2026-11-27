@@ -284,7 +284,7 @@ export default function AdminOverview() {
                                 {money(stats.walletBalances)}
                             </p>
                             <p className="relative mt-3 max-w-md text-sm text-[#8f7768]">
-                                What {stats.users.total.toLocaleString()} customers hold in their wallets right now. Your
+                                What <span className="font-bold text-3xl text-[#fbf3ec]">{stats.users.total.toLocaleString()}</span> customers hold in their wallets right now. Your
                                 bank and provider funds should always cover this amount.
                             </p>
                         </section>
