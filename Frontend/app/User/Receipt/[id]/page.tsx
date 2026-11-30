@@ -141,7 +141,7 @@ export default function ReceiptPage() {
                 />
                 <Row label="Reference" value={tx.reference} />
                 {/* <Row label="Transaction ID" value={tx.id} /> */}
-                {/* <Row label="Transaction ID" value={String(tx.id)} /> */}
+                <Row label="Transaction ID" value={String(tx.reference)} />
               </div>
 
               <p className="mt-6 text-center text-[11px] text-[#8f7768]">
