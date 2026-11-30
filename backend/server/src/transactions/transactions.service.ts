@@ -62,7 +62,6 @@
 
 
 
-
 import { Injectable, NotFoundException } from '@nestjs/common';
 import { PrismaService } from 'src/prisma.service';
 
@@ -127,19 +126,14 @@ export class TransactionsService {
   }
 
   /**
-   * Returns one transaction for the receipt page.
-   * Adds a ready-made `transactionId` so the frontend never has to guess
-   * which field holds the reference.
+   * Returns one transaction for the receipt page, exactly as stored
+   * (including providerRef, which the receipt shows as the Transaction ID).
    */
   async findOne(userId: number, id: number) {
     const tx = await this.prisma.transaction.findFirst({
       where: { id, userId },
     });
     if (!tx) throw new NotFoundException('Receipt not found');
-
-    return {
-      ...tx,
-      transactionId: tx.providerRef ?? `SP-${String(tx.id).padStart(8, '0')}`,
-    };
+    return tx;
   }
 }

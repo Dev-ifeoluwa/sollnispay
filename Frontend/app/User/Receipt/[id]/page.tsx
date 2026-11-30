@@ -423,6 +423,10 @@
 
 
 
+
+
+
+
 "use client";
 
 import { useEffect, useState } from "react";
@@ -437,7 +441,7 @@ type Tx = {
   amount: number;
   description?: string;
   status?: string; // SUCCESS | PENDING | FAILED | REVERSED
-  transactionId?: string; // built by the backend (providerRef, or SP-00000042 fallback)
+  providerRef?: string | null; // the real reference stored in the database
   createdAt: string;
 };
 
@@ -447,9 +451,8 @@ const naira = (n: number) =>
 // Same rule your Recent activity list uses to decide + or -
 const isCredit = (tx: Tx) => /FUNDING|CREDIT|REFUND/i.test(tx.type ?? "");
 
-// Safety net in case the backend ever doesn't send transactionId
-const getTxnId = (tx: Tx) =>
-  tx.transactionId || `SP-${String(tx.id).padStart(8, "0")}`;
+// Transaction ID = the providerRef from the database
+const getTxnId = (tx: Tx) => tx.providerRef || String(tx.id);
 
 function StatusBadge({ status = "" }: { status?: string }) {
   const s = status.toUpperCase();
@@ -600,10 +603,3 @@ export default function ReceiptPage() {
     </main>
   );
 }
-
-
-
-
-
-
-
