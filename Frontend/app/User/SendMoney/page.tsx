@@ -282,7 +282,7 @@ export default function SendMoneyPage() {
                             {mode === "wallet" ? (
                                 <div>
                                     <label className="block text-xs text-[#8f7768] mb-1.5">
-                                        Recipient email or phone number
+                                       Sollnis registered phone number
                                     </label>
                                     <input
                                         className={inputCls}
