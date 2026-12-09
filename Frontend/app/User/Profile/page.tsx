@@ -97,7 +97,7 @@ export default function ProfilePage() {
               <button
                 onClick={() => router.back()}
                 className="flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white/[0.06] border border-white/[0.08] text-[#d8c3b6] hover:text-white transition"
-              >
+                >
                 <ArrowLeft size={16} />
               </button>
               <h1 className="text-lg sm:text-xl font-semibold italic font-serif text-[#fbf3ec]">
