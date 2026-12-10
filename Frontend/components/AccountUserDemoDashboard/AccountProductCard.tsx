@@ -82,9 +82,9 @@ export default function AccountProductCard() {
               <span className="inline-block text-[11px] font-bold text-[#f4b860] bg-[#f4b860]/15 px-2.5 py-1 rounded-full">
                 Popular
               </span>
-              <p className="mt-3 text-base sm:text-lg font-semibold italic font-serif text-[#fbf3ec] leading-snug">
-                <p>Mobile data</p>
-              </p>
+              {/* <p > */}
+                <p className="mt-3 text-base sm:text-lg font-semibold italic font-serif text-[#fbf3ec] leading-snug">Mobile data</p>
+              {/* </p> */}
               <p className="mt-1.5 text-xs sm:text-sm text-[#8f7768] leading-relaxed">Login to purchase Mobile data</p>
             </div>
             <span className="flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#ff7a3d] text-[#1a0d05]">
