@@ -351,19 +351,19 @@ export default function ReceiptPage() {
               </div>
 
               {/* ===== Action buttons (not in the image/PDF) ===== */}
-              <div className="print:hidden grid grid-cols-2 gap-3 px-[18px] pb-8">
-                <button
+              <div className="print:hidden grid grid-cols-1 gap-3 px-[18px] pb-8">
+                {/* <button
                   onClick={share}
                   disabled={sharing}
                   className="flex h-[54px] items-center justify-center gap-2.5 rounded-2xl bg-[#ff6b2c] text-[16px] font-bold text-white disabled:opacity-60"
                 >
                   <Share2 size={19} /> {sharing ? "Preparing…" : "Share"}
-                </button>
+                </button> */}
                 <button
                   onClick={savePdf}
-                  className="flex h-[54px] items-center justify-center gap-2.5 rounded-2xl border border-[#6b4228] bg-[#4a2a17] text-[16px] font-bold text-[#fbe9dc]"
+                  className="flex h-[54px] items-center justify-center gap-2.5 rounded-2xl border border-[#6b4228] bg-[#ff6b2c] text-[16px] font-bold text-[#fbe9dc]"
                 >
-                  <Download size={19} /> Save as PDF
+                  <Share2 size={19} /> Save Receipt
                 </button>
               </div>
             </>
