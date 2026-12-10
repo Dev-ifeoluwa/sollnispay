@@ -253,14 +253,14 @@ export default function ReceiptPage() {
                   />
 
                   {/* back button: visible on screen, left out of the image/PDF */}
-                  <button
+                  {/* <button
                     data-no-export="true"
                     onClick={() => router.back()}
-                    className="print:hidden absolute left-3 top-3 mb-7 z-20 flex h-8 w-8 items-center justify-center rounded-full bg-black/20 text-white"
+                    className="print:hidden absolute left-3 top-3 mb-15 z-20 flex h-8 w-8 items-center justify-center rounded-full bg-black/20 text-white"
                     aria-label="Back"
                   >
                     <ArrowLeft size={16} />
-                  </button>
+                  </button> */}
 
                   {/* header row */}
                   <div className="relative z-10 flex h-9 items-center justify-between">
@@ -275,10 +275,10 @@ export default function ReceiptPage() {
                   {/* amount */}
                   <div className="relative z-10 mt-7 text-center">
                     <p className="text-[14px] text-white/80">{credit ? "You received" : "You paid"}</p>
-                    <p className="mt-0.5 text-[52px] font-extrabold leading-none tracking-tight text-white">
+                    <p className="mt-0.5 text-[45px] font-extrabold leading-none tracking-tight text-white">
                       {naira(tx.amount)}
                     </p>
-                    <div className="mt-[18px]">
+                    <div className="mt-[15px]">
                       <StatusPill status={tx.status} />
                     </div>
                   </div>
