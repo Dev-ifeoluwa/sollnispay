@@ -15,10 +15,12 @@ async function bootstrap() {
     origin: [
       'https://pay.sollnistechnologies.com',
       'https://sollnispay.vercel.app',
-      'https://animated-space-computing-machine-vxpwprrgx69fxrg5-3000.app.github.dev',
+      // 'https://animated-space-computing-machine-vxpwprrgx69fxrg5-3000.app.github.dev',
+      'https://ideal-waffle-5wv5vrr46qj34prw-3000.app.github.dev',
       'http://localhost:3000',
     ],
     methods: 'GET,HEAD,PUT,PATCH,POST,DELETE,OPTIONS',
+    allowedHeaders: ['Content-Type', 'Authorization'],
     credentials: true,
   })
   app.use(cookieParser())
