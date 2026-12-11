@@ -52,6 +52,10 @@ model TotalUser {
   firstName            String
   lastName             String
   phoneNumber          String
+  address              String?
+  city                 String?
+  state                String?
+  dateOfBirth          DateTime?
   transactionPin       String?
   balance              Float               @default(0)
   transactions         Transaction[]

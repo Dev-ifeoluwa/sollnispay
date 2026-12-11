@@ -23,7 +23,8 @@ import { YangaplugModule } from './yangaplug/yangaplug.module';
 import { AirtimeModule } from './airtime/airtime.module';
 import { CableModule } from './cable/cable.module';
 import { CardsModule } from './cards/cards.module';
-
+// import { ProfileModule } from './profile/profile.module'
+import { ProfileModule } from './profile/profile.module';
  
  
  
@@ -31,7 +32,7 @@ import { CardsModule } from './cards/cards.module';
   imports: [
   ConfigModule.forRoot({ isGlobal: true }),
   ScheduleModule.forRoot(),            // <- add
-  AuthModule, UsersModule, CurrencyModule, TransactionsModule, PinModule,
+  AuthModule, UsersModule, CurrencyModule, TransactionsModule, PinModule, ProfileModule,
   WebhooksModule, PaystackModule,
   SabussModule, DataModule, TransfersModule, MailModule, AdminModule, YangaplugModule, AirtimeModule, CableModule, CardsModule,
 ],

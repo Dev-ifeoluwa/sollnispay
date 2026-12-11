@@ -70,15 +70,15 @@ export default function ProfilePage() {
   // };
 
   async function handleLogout() {
-  await clearPwaCaches()
-  localStorage.removeItem('token');
-  router.push('/Account/Signin');
-}
+    await clearPwaCaches()
+    localStorage.removeItem('token');
+    router.push('/Account/Signin');
+  }
 
   const handleDeleteAccount = () => {
     router.push('/User/DeleteAccount');
   }
-  
+
 
   return (
     <>
@@ -97,7 +97,7 @@ export default function ProfilePage() {
               <button
                 onClick={() => router.back()}
                 className="flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white/[0.06] border border-white/[0.08] text-[#d8c3b6] hover:text-white transition"
-                >
+              >
                 <ArrowLeft size={16} />
               </button>
               <h1 className="text-lg sm:text-xl font-semibold italic font-serif text-[#fbf3ec]">
@@ -161,13 +161,20 @@ export default function ProfilePage() {
             {/* Account group */}
             <p className="text-xs font-bold text-[#8f7768] mt-7 mb-2.5 px-1">Account</p>
             <div className="rounded-2xl border border-white/[0.08] bg-[#26140c] divide-y divide-white/[0.06] overflow-hidden">
-              <ProfileRow
+              {/* <ProfileRow
                 icon={<User size={16} />}
                 tone="tone-1"
                 label="Personal information"
                 sub="Name, phone, address"
                 href=""
                 // href="/User/Profile/Personal"
+              /> */}
+              <ProfileRow
+                icon={<User size={16} />}
+                tone="tone-1"
+                label="Personal information"
+                sub={profile.address && profile.city && profile.state ? "Name, phone, address" : "Add your address"}
+                href="/User/Profile/Personal"
               />
               <ProfileRow
                 icon={<CreditCard size={16} />}
@@ -175,7 +182,7 @@ export default function ProfilePage() {
                 label="Linked cards"
                 value={`${profile.linkedCards?.length ?? 0} cards`}
                 href=""
-                // href="/User/Profile/Cards"
+              // href="/User/Profile/Cards"
               />
               <ProfileRow
                 icon={<ShieldCheck size={16} />}
@@ -183,19 +190,26 @@ export default function ProfilePage() {
                 label="Identity verification"
                 sub={profile.bvnLinked ? "BVN linked" : "BVN not linked"}
                 href=""
-                // href="/User/Profile/Verification"
+              // href="/User/Profile/Verification"
               />
             </div>
 
             {/* Security group */}
             <p className="text-xs font-bold text-[#8f7768] mt-7 mb-2.5 px-1">Security</p>
             <div className="rounded-2xl border border-white/[0.08] bg-[#26140c] divide-y divide-white/[0.06] overflow-hidden">
-              <ProfileRow
+              {/* <ProfileRow
                 icon={<Lock size={16} />}
                 tone="tone-1"
                 label="Transaction PIN"
                 href=""
                 // href="/User/Profile/Pin"
+              /> */}
+              <ProfileRow
+                icon={<Lock size={16} />}
+                tone="tone-1"
+                label="Transaction PIN"
+                sub={profile.hasPin ? "Set" : "Not set"}
+                href="/User/Profile/Pin"
               />
               <ProfileRow
                 icon={<Fingerprint size={16} />}
@@ -203,14 +217,14 @@ export default function ProfilePage() {
                 label="Biometric login"
                 value={profile.biometricEnabled ? "On" : "Off"}
                 href=""
-                // href="/User/Profile/Biometrics"
+              // href="/User/Profile/Biometrics"
               />
               <ProfileRow
                 icon={<ShieldAlert size={16} />}
                 tone="tone-3"
                 label="Two-factor authentication"
                 href=""
-                // href="/User/Profile/TwoFactor"
+              // href="/User/Profile/TwoFactor"
               />
             </div>
 
@@ -222,14 +236,14 @@ export default function ProfilePage() {
                 tone="tone-1"
                 label="Help centre"
                 href=""
-                // href="/User/Support"
+              // href="/User/Support"
               />
               <ProfileRow
                 icon={<Gift size={16} />}
                 tone="tone-2"
                 label="Refer & earn"
                 href=""
-                // href="/User/Refer"
+              // href="/User/Refer"
               />
             </div>
 
@@ -237,15 +251,15 @@ export default function ProfilePage() {
             <button
               onClick={handleLogout}
               className="cursor-pointer w-full mt-7 mb-5 flex items-center justify-center gap-2 rounded-xl py-3.5 font-bold text-sm text-[#e8563a] bg-[#e8563a]/10 border border-[#e8563a]/25"
-              >
+            >
               <LogOut size={15} />
               Log out
             </button>
             <button
               onClick={handleDeleteAccount}
               className="cursor-pointer w-full mt-2 mb-10 flex items-center justify-center gap-2 rounded-xl py-3.5 font-bold text-sm text-[#e8563a] bg-[#e8563a]/10 border border-[#e8563a]/25"
-              >
-              
+            >
+
               Delete Account
             </button>
 
