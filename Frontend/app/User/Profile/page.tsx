@@ -27,6 +27,11 @@ export default function ProfilePage() {
   const router = useRouter();
   const [profile, setProfile] = useState<any>(null);
 
+  // const router = useRouter()
+    const HandleClick = () => {
+        router.push("/UserDashboard")
+    }
+
   const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000';
 
   useEffect(() => {
@@ -95,7 +100,7 @@ export default function ProfilePage() {
             {/* Top bar */}
             <div className="flex items-center justify-between mb-4">
               <button
-                onClick={() => router.back()}
+                onClick={HandleClick}
                 className="flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white/[0.06] border border-white/[0.08] text-[#d8c3b6] hover:text-white transition"
               >
                 <ArrowLeft size={16} />
