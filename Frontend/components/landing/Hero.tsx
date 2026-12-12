@@ -53,7 +53,7 @@ export default function Hero() {
 
 function HeroVisual() {
   return (
-    <div className="relative mx-auto h-[350px] w-[350px] lg:h-[560px] lg:w-[560px]">
+    <div className="relative mx-auto h-[350px] w-[300px] lg:h-[560px] lg:w-[560px]">
       <div className="absolute left-0 top-0 h-[560px] w-[560px] origin-top-left scale-[.625] lg:scale-100">
         <div className="absolute inset-10 animate-orbit rounded-full border border-dashed border-line">
           <span className="absolute -top-[7px] left-[233px] h-3.5 w-3.5 rounded-full bg-brand shadow-[0_0_20px_#F58A1F]" />
@@ -80,7 +80,7 @@ function HeroVisual() {
         </div>
 
         <FloatChip icon={Plus} text="+₦20,000 received" className="left-2.5 top-[130px]" duration={5} />
-        <FloatChip icon={Check} text="Data delivered" className="right-0 top-[270px]" duration={6} delay={0.8} />
+        <FloatChip icon={Check} text="Data delivered" className="right-10 top-[270px]" duration={6} delay={0.8} />
         <FloatChip icon={CreditCard} text="Virtual card •• 4821" className="bottom-[50px] left-10" duration={7} delay={1.6} />
       </div>
     </div>

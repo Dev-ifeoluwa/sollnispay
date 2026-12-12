@@ -15,10 +15,10 @@ export default function AppShowcase() {
             <div className="absolute inset-x-0 top-[150px] select-none text-center font-display text-[250px] font-bold leading-none text-transparent [-webkit-text-stroke:2px_#4A3426]" aria-hidden="true">PAY</div>
 
             {/* CHANGED: each phone is wrapped in its own absolute div */}
-            <div className="absolute left-5 top-20 -rotate-[9deg]">
+            <div className="absolute left-10 top-20 -rotate-[9deg]">
               <PhoneMock kind="data" />
             </div>
-            <div className="absolute left-[380px] top-20 rotate-[9deg]">
+            <div className="absolute left-[480px] top-20 rotate-[9deg]">
               <PhoneMock kind="card" />
             </div>
             <div className="absolute left-[200px] top-5 z-10 animate-float [animation-duration:7s]">
