@@ -34,7 +34,7 @@ export default function Hero() {
           </p>
           <div className="animate-rise flex w-full flex-col gap-3 [animation-delay:.45s] sm:flex-row sm:gap-4">
             <Button
-              onClick={handleAccount}
+              // onClick={handleAccount}
               className="w-full animate-glowbtn whitespace-nowrap !px-0 sm:w-[190px]">
               Get started
             </Button>
