@@ -19,12 +19,9 @@ export default function FancyHeading() {
   return (
     <div className="relative group">
       <Animate type="fade-right" delay={300}>
-        <h1 
-          className="text-balance text-white text-[length:clamp(2.2rem,5.6vw,4.5rem)] font-medium leading-[1.02] tracking-[-0.025em]"
-          style={{ fontFamily: "'Playfair Display', serif" }}
-          // className="text-2xl mt-0.5 md:text-3xl lg:text-5xl leading-tight lg:leading-18 text-white font-stretch-85% font-semibold"
-        >
-            <span className="text-orange-500 font-[family-name:var(--font-domine)]">One</span> app. Every transaction you need.
+        <h1 className="animate-rise mt-5 font-display text-[2.4rem] leading-[1.08] font-bold [animation-delay:.15s] min-[380px]:text-[2.6rem] sm:text-[3.25rem] md:text-[80px] md:leading-none">
+          One app every transaction,{" "}
+          <span className="font-accent text-[1em] font-normal italic tracking-normal text-brand">you need.</span>
         </h1>
       </Animate>
       <div className="lens hidden group-hover:block group-active:block"></div>

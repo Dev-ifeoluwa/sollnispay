@@ -225,7 +225,7 @@
 
 
 import Link from "next/link";
-import FancyHeading from "./HeroMirror";
+import FancyHeading from "../landing/HeroMirror";
 import PhoneShowcase from "./Phonemock";
 // import PhoneShowcase from "./PhoneShowcase";
 

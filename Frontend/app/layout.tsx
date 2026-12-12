@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Inter_Tight, Instrument_Serif } from "next/font/google";
 import "./globals.css";
 import AosInit from "components/AosInit";
 import MouseDot from "components/MouseDot";
@@ -15,6 +15,19 @@ const geistSans = Geist({
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+});
+
+const grotesk = Inter_Tight({
+  variable: "--font-grotesk",
+  subsets: ["latin"],
+  weight: ["700", "800"],
+});
+
+const instrument = Instrument_Serif({
+  variable: "--font-instrument",
+  subsets: ["latin"],
+  weight: "400",
+  style: ["normal", "italic"],
 });
 
 export const metadata: Metadata = {
@@ -38,8 +51,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+    // <html lang="en">
+      <html lang="en" className={`${geistSans.variable} ${geistMono.variable} ${grotesk.variable} ${instrument.variable}`}>
+        <body className="antialiased">
         <AosInit />
         <MouseDot />
         {children}
