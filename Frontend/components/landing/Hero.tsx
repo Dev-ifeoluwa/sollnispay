@@ -29,7 +29,7 @@ export default function Hero() {
             One app every transaction, <span className="font-accent text-[1em] font-normal italic tracking-normal text-brand">you need.</span>
           </h1> */}
 
-          <p className="animate-rise mb-8 mt-5 max-w-[450px] text-base leading-relaxed text-muted [animation-delay:.3s] lg:mt-6 lg:text-[19px]">
+          <p className="animate-rise mb-8 mt-5 w-full max-w-[500px] text-base leading-relaxed text-muted [animation-delay:.3s] lg:mt-6 lg:text-[19px]">
             Fund your wallet, buy data and airtime, pay bills, swap currencies and spend with a virtual card, all from Sollnispay.
           </p>
           <div className="animate-rise flex w-full flex-col gap-3 [animation-delay:.45s] sm:flex-row sm:gap-4">

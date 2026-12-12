@@ -48,7 +48,7 @@ export function SectionHead({
         {eyebrow}
       </div>
 
-      <h2 className="font-display text-[45px] font-semibold leading-none  lg:text-[65px]">
+      <h2 className="font-display text-[43px] font-semibold leading-[1.1]  lg:text-[65px]">
         {title}{" "}
         <span className="font-accent text-[1em] font-normal italic tracking-normal text-brand">
           {accent}
