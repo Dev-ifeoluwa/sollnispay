@@ -18,7 +18,7 @@ export default function AppShowcase() {
             <div className="absolute left-10 top-20 -rotate-[9deg]">
               <PhoneMock kind="data" />
             </div>
-            <div className="absolute left-[480px] top-20 rotate-[9deg]">
+            <div className="absolute left-[380px] top-20 rotate-[9deg]">
               <PhoneMock kind="card" />
             </div>
             <div className="absolute left-[200px] top-5 z-10 animate-float [animation-duration:7s]">
