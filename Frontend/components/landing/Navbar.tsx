@@ -108,10 +108,10 @@ import Image from "next/image";
 import { Menu, X } from "lucide-react";
 
 const links = [
-    { href: "/Personal", label: "Personal" },
-    { href: "/About", label: "About" },
-    { href: "/Company", label: "Company" },
-    { href: "/Contact", label: "Contact" },
+    { href: "/", label: "Products" },
+    { href: "/", label: "Security" },
+    { href: "/", label: "Company" },
+    { href: "/Contact", label: "Help" },
 ];
 
 export default function Navbar() {
