@@ -34,11 +34,13 @@ export default function Hero() {
           </p>
           <div className="animate-rise flex w-full flex-col gap-3 [animation-delay:.45s] sm:flex-row sm:gap-4">
             <Button
-              // onClick={handleAccount}
-              className="w-full animate-glowbtn whitespace-nowrap !px-0 sm:w-[190px]">
+              onClick={handleAccount}
+              className="w-full cursor-pointer animate-glowbtn whitespace-nowrap !px-0 sm:w-[190px]">
               Get started
             </Button>
-            <Button variant="outline" className="w-full whitespace-nowrap !px-0 sm:w-[220px]">
+            <Button 
+              onClick={handleAccount}
+              variant="outline" className="w-full whitespace-nowrap !px-0 sm:w-[220px]">
               See how it works
             </Button>
           </div>

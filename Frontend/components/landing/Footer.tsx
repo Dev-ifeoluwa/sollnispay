@@ -5,7 +5,7 @@ import Link from "next/link";
 const cols = [
   ["Services", ["Mobile data", "Airtime", "Cable TV", "Electricity", "Sollnissolar"]],
   ["Company", ["About Sollnis Technologies", "Pricing", "Security", "FAQ"]],
-  ["Contact", ["No 2 Folayan Road, Ipoti Ekiti, Ekiti State, Nigeria", "09136745664", "info.sollnistechnologies@gmail.com"]],
+  ["Contact", ["Omisanjana street sije road, Ado Ekiti, Ekiti State, Nigeria", "09136745664", "info.sollnistechnologies@gmail.com"]],
 ] as const;
 
 export default function Footer() {

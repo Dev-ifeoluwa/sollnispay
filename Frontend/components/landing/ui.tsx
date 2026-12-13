@@ -1,4 +1,4 @@
-import { useId, type ElementType, type ReactNode } from "react";
+import { useId, type ButtonHTMLAttributes, type ElementType, type ReactNode } from "react";
 import { ArrowUp, Check } from "lucide-react";
 
 export const wrap = "mx-auto w-full max-w-[1200px] px-5 md:px-10 xl:px-0";
@@ -8,20 +8,28 @@ export function Logo() {
   return (
     <a href="#" className="flex items-center gap-2.5" aria-label="Sollnis Pay home">
       <span className="flex h-9 w-9 items-center justify-center rounded-[11px] bg-brand font-display font-bold text-dark">S</span>
-      <span className="font-display text-xl font-bold">Sollnis Pay</span>
+      <span className="font-display text-xl font-bold">Sollnispay</span>
     </a>
   );
 }
 
-type BtnProps = { children: ReactNode; variant?: "primary" | "outline" | "dark"; className?: string };
-export function Button({ children, variant = "primary", className = "" }: BtnProps) {
+type BtnProps = ButtonHTMLAttributes<HTMLButtonElement> & {
+  children: ReactNode;
+  variant?: "primary" | "outline" | "dark";
+};
+
+export function Button({ children, variant = "primary", className = "", type = "button", ...props }: BtnProps) {
   const styles = {
     primary: "bg-brand text-dark",
     outline: "border-[1.5px] border-line text-cream",
     dark: "bg-dark text-cream",
   }[variant];
   return (
-    <button className={`h-14 rounded-full px-8 text-base font-bold transition-transform hover:scale-105 ${styles} ${className}`}>
+    <button
+      type={type}
+      {...props}
+      className={`h-14 rounded-full px-8 text-base font-bold transition-transform hover:scale-105 ${styles} ${className}`}
+    >
       {children}
     </button>
   );

@@ -10,7 +10,7 @@ const services = [
   { icon: Gift, title: "Gift cards", text: "Buy and sell at clear rates.", soon: true },
   { icon: ArrowLeftRight, title: "Currency swap", text: "Hold and convert between wallets.", soon: true },
   { icon: CreditCard, title: "Virtual card", text: "A USD card for online spending.", soon: true },
-  { icon: Sun, title: "Sollnis Solar", text: "Generators, installs and batteries." },
+  { icon: Sun, title: "Sollnissolar", text: "Generators, installs and batteries." },
 ];
 
 export default function Services() {
