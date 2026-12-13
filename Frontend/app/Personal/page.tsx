@@ -25,7 +25,7 @@ import Solar from "components/landing/Solar";
 // import Security from "components/landing/Solar";
 import Steps from "components/landing/Steps";
 import VirtualCard from "components/landing/VirtualCard";
-import Navbar from "components/PersonalComponent/Navbar";
+import Navbar from "components/landing/Navbar";
 
 // export default function PersonalPage() {
 //   return (

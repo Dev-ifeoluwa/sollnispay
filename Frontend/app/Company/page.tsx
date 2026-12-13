@@ -1,5 +1,5 @@
 import Footer from "components/PersonalComponent/Footer";
-import Navbar from "components/PersonalComponent/Navbar";
+import Navbar from "components/landing/Navbar";
 
 export default function CompanyPage() {
     return(
