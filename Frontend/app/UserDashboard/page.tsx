@@ -172,7 +172,7 @@ export default function UserDashboard() {
     const filtered: any[] = (dashboard?.transactions ?? [])
     .filter((tx: any) => new Date(tx.createdAt).getTime() >= cutoff)
     .sort((a: any, b: any) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
-    const visibleTransactions = filtered.slice(0, 1);
+    const visibleTransactions = filtered.slice(0, 2);
 
     // ── autoplay ──
     // Respect the "reduce motion" setting, and don't keep moving while the tab is in the background
@@ -440,9 +440,27 @@ export default function UserDashboard() {
                 </div>
 
 
+                
+
+                {/* Quick actions */}
+                <div className="">
+                    <AccountProductCard />
+                </div>
+
+                {/* <div>
+                    <BannerCarousel
+                        className="my-4"
+                        aspectRatio={1200 / 250}
+                        banners={[
+                            { src: "/sollnisbanner2.png", alt: "Power your home with Sollnis Solar", href: "/User/Sollnissolar" },
+                            { src: "/sollnisbanner1.png", alt: "Get your solar", href: "https://whatsapp.com/channel/0029Vb9HTkaJJhzX6j9xzn28" },
+                        ]}
+                    />
+                </div> */}
+
                 {/* Recent transactions */}
                 <div className="mt-6 sm:mt-7 min-h-[50px] rounded-2xl  bg-gradient-to-br from-[#3a1c0d] to-[#241209] divide-y divide-white/[0.06] overflow-hidden">
-                    <div className="flex items-center justify-between mb-1 px-2 py-2 sm:px-6 sm:py-1">
+                    <div className="flex items-center justify-between mb-1 px-4 py-2 sm:px-6 sm:py-1">
                         <h4 className="text-md sm:text-lg font-semibold italic font-serif text-[#fbf3ec]">
                             Recent activity
                         </h4>
@@ -466,23 +484,6 @@ export default function UserDashboard() {
                         )}
                     </div>
                 </div>
-
-                {/* Quick actions */}
-                <div className="">
-                    <AccountProductCard />
-                </div>
-
-                {/* <div>
-                    <BannerCarousel
-                        className="my-4"
-                        aspectRatio={1200 / 250}
-                        banners={[
-                            { src: "/sollnisbanner2.png", alt: "Power your home with Sollnis Solar", href: "/User/Sollnissolar" },
-                            { src: "/sollnisbanner1.png", alt: "Get your solar", href: "https://whatsapp.com/channel/0029Vb9HTkaJJhzX6j9xzn28" },
-                        ]}
-                    />
-                </div> */}
-
                 
             </div>
         </div>
