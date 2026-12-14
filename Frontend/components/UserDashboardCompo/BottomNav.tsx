@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { ArrowLeftRight, CreditCard, Home, List, User } from "lucide-react";
 
 // Change the Home link to wherever your dashboard page lives
-const HOME_HREF = "/User/Dashboard";
+const HOME_HREF = "/UserDashboard";
 
 const items = [
   { label: "Home", href: HOME_HREF, icon: Home },
