@@ -25,9 +25,9 @@ export default function AccountProductCard() {
 
 
   return (
-    <div className="flex flex-col gap-4 py-6 sm:px-3">
+    <div className="flex flex-col gap-4 py-4 sm:px-2">
       <div className="flex items-center justify-between">
-        <h4 className="text-lg sm:text-xl font-semibold italic font-serif text-[#fbf3ec]">
+        <h4 className="text-md sm:text-lg font-semibold italic font-serif text-[#fbf3ec]">
           Services
         </h4>
         <Link
@@ -46,12 +46,12 @@ export default function AccountProductCard() {
             href={featured.href}
             onClick={(e) => handleClick(e, featured.comingSoon)}
             className="row-span-2 flex flex-col justify-between rounded-2xl border border-white/[0.08] bg-gradient-to-br from-[#3a1c0d] to-[#241209] px-4 py-5 sm:px-5 sm:py-6 min-h-[190px] sm:min-h-[210px]"
-          >
+            >
             <div>
               <span className="inline-block text-[11px] font-bold text-[#f4b860] bg-[#f4b860]/15 px-2.5 py-1 rounded-full">
                 Popular
               </span>
-              <p className="mt-3 text-base sm:text-lg font-semibold italic font-serif text-[#fbf3ec] leading-snug">
+              <p className="mt-3 text-base sm:text-lg italic font-serif text-[#fbf3ec] leading-snug">
                 {featured.Name}
               </p>
               {/* {featured.description && (
@@ -76,7 +76,7 @@ export default function AccountProductCard() {
                 <span className="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ff7a3d]/15 text-[#ff7a3d]">
                   <Icon size={18} />
                 </span>
-                <p className="text-sm font-semibold text-[#fbf3ec]">{Name}</p>
+                <p className="text-sm text-[#fbf3ec]">{Name}</p>
               </Link>
             ))}
           </div>
@@ -96,7 +96,7 @@ export default function AccountProductCard() {
               <span className="flex items-center justify-center w-10 h-10 rounded-xl bg-[#ff7a3d]/15 text-[#ff7a3d]">
                 <Icon size={18} />
               </span>
-              <p className="text-sm font-semibold text-[#fbf3ec]">{Name}</p>
+              <p className="text-sm text-[#fbf3ec]">{Name}</p>
             </Link>
           ))}
         </div>

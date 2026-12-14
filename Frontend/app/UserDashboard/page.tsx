@@ -441,9 +441,9 @@ export default function UserDashboard() {
 
 
                 {/* Recent transactions */}
-                <div className="mt-8 sm:mt-10 min-h-[50px] rounded-2xl border border-white/[0.08] bg-[#1e100a] divide-y divide-white/[0.06] overflow-hidden">
-                    <div className="flex items-center justify-between mb-3 px-4 py-3 sm:px-6 sm:py-2">
-                        <h4 className="text-lg sm:text-xl font-semibold italic font-serif text-[#fbf3ec]">
+                <div className="mt-6 sm:mt-7 min-h-[50px] rounded-2xl  bg-gradient-to-br from-[#3a1c0d] to-[#241209] divide-y divide-white/[0.06] overflow-hidden">
+                    <div className="flex items-center justify-between mb-1 px-2 py-2 sm:px-6 sm:py-1">
+                        <h4 className="text-md sm:text-lg font-semibold italic font-serif text-[#fbf3ec]">
                             Recent activity
                         </h4>
                         <Link href="/User/Transactions" className="text-sm font-semibold text-[#ff7a3d] whitespace-nowrap">

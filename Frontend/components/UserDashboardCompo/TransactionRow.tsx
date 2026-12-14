@@ -27,8 +27,8 @@ export default function TransactionRow({ tx }: { tx: any }) {
             href={`/User/Receipt/${tx.id}`}
             className="flex items-center gap-3 sm:gap-4 px-4 py-3 sm:px-6 sm:py-4 hover:bg-white/[0.03] transition"
         >
-            <div className="flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#26140c] border border-white/[0.08] text-[#ff7a3d]">
-                {isCredit ? <ArrowDownLeft size={16} /> : <ArrowUpRight size={16} />}
+            <div className="flex-shrink-0 flex items-center justify-center w-7 h-7 sm:w-5 sm:h-5 rounded-xl bg-[#26140c] border border-white/[0.08] text-[#ff7a3d]">
+                {isCredit ? <ArrowDownLeft size={13} /> : <ArrowUpRight size={13} />}
             </div>
 
             <div className="min-w-0 flex-1 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-0.5 sm:gap-4">
