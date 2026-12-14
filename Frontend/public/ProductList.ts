@@ -21,7 +21,7 @@ import {
   export const Products: Product[] = [
     {
       icon: Earth,
-      Name: "Mobile data",
+      Name: "Data",
       // href: "/",
       href: "/User/Mobiledata",
       // comingSoon: true,
@@ -35,7 +35,7 @@ import {
     },
      {
       icon: Monitor,
-      Name: "Cable TV",
+      Name: "TV",
       // href: "",
       href: "/User/Tvsubscription",
       // comingSoon: true,

@@ -138,7 +138,7 @@ export default function AccountProductCard({ limit }: { limit?: number }) {
   return (
     <div className="flex flex-col gap-3">
       <div className="flex items-center justify-between">
-        <h4 className="font-serif text-[19px] font-semibold italic text-[#fbf3ec]">Pay bills</h4>
+        <h4 className="font-serif text-[19px] text-sm md:text-md font-semibold italic text-[#fbf3ec]">Pay bills</h4>
         <Link href="/User/Services" className="text-[13px] font-semibold text-[#F67237] transition hover:text-[#ff9a5c]">
           See all
         </Link>
