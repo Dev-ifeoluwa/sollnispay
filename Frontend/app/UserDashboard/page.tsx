@@ -172,7 +172,7 @@ export default function UserDashboard() {
     const filtered: any[] = (dashboard?.transactions ?? [])
     .filter((tx: any) => new Date(tx.createdAt).getTime() >= cutoff)
     .sort((a: any, b: any) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
-    const visibleTransactions = filtered.slice(0, 3);
+    const visibleTransactions = filtered.slice(0, 1);
 
     // ── autoplay ──
     // Respect the "reduce motion" setting, and don't keep moving while the tab is in the background
@@ -376,14 +376,14 @@ export default function UserDashboard() {
 
                                             {/* bottom row: holder + actions */}
                                             <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-5">
-                                                <div>
+                                                {/* <div>
                                                     <p className="text-[10px] uppercase tracking-[0.2em] text-[#8f7768]">
                                                         Wallet holder
                                                     </p>
                                                     <p className="text-sm sm:text-base font-semibold capitalize tracking-wider text-[#fbf3ec]">
                                                         {dashboard.firstName} {dashboard.lastName}
                                                     </p>
-                                                </div>
+                                                </div> */}
 
                                                 {naira ? (
                                                     <div className="flex gap-3">
@@ -439,25 +439,10 @@ export default function UserDashboard() {
                     </div>
                 </div>
 
-                {/* Quick actions */}
-                <div className="mt-6 sm:mt-8">
-                    <AccountProductCard />
-                </div>
-
-                <div>
-                    <BannerCarousel
-                        className="my-4"
-                        aspectRatio={1200 / 250}
-                        banners={[
-                            { src: "/sollnisbanner2.png", alt: "Power your home with Sollnis Solar", href: "/User/Sollnissolar" },
-                            { src: "/sollnisbanner1.png", alt: "Get your solar", href: "https://whatsapp.com/channel/0029Vb9HTkaJJhzX6j9xzn28" },
-                        ]}
-                    />
-                </div>
 
                 {/* Recent transactions */}
-                <div className="mt-8 sm:mt-10">
-                    <div className="flex items-center justify-between mb-4">
+                <div className="mt-8 sm:mt-10 min-h-[50px] rounded-2xl border border-white/[0.08] bg-[#1e100a] divide-y divide-white/[0.06] overflow-hidden">
+                    <div className="flex items-center justify-between mb-3 px-4 py-3 sm:px-6 sm:py-2">
                         <h4 className="text-lg sm:text-xl font-semibold italic font-serif text-[#fbf3ec]">
                             Recent activity
                         </h4>
@@ -467,13 +452,13 @@ export default function UserDashboard() {
                     </div>
 
                     {/* fixed minimum height so the page doesn't jump when autoplay switches wallet */}
-                    <div className="min-h-[260px]">
+                    <div className="">
                         {visibleTransactions.length === 0 ? (
                             <p className="text-[#8f7768] text-sm my-5 text-center py-10">
                                 No {activeMeta.label} transactions in the last {rangeDays} days.
                             </p>
                         ) : (
-                            <div className="rounded-2xl border border-white/[0.08] bg-[#1e100a] divide-y divide-white/[0.06] overflow-hidden">
+                            <div className="">
                                 {visibleTransactions.map((tx: any) => (
                                     <TransactionRow key={tx.id} tx={tx} />
                                 ))}
@@ -481,6 +466,24 @@ export default function UserDashboard() {
                         )}
                     </div>
                 </div>
+
+                {/* Quick actions */}
+                <div className="">
+                    <AccountProductCard />
+                </div>
+
+                {/* <div>
+                    <BannerCarousel
+                        className="my-4"
+                        aspectRatio={1200 / 250}
+                        banners={[
+                            { src: "/sollnisbanner2.png", alt: "Power your home with Sollnis Solar", href: "/User/Sollnissolar" },
+                            { src: "/sollnisbanner1.png", alt: "Get your solar", href: "https://whatsapp.com/channel/0029Vb9HTkaJJhzX6j9xzn28" },
+                        ]}
+                    />
+                </div> */}
+
+                
             </div>
         </div>
     );
