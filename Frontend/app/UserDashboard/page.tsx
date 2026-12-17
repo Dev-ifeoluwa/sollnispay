@@ -506,7 +506,7 @@
 import AccountProductCard from "components/UserDashboardCompo/AccountProductCard";
 import BottomNav from "components/UserDashboardCompo/BottomNav";
 import { useEffect, useRef, useState } from "react";
-import { Bell, EyeIcon, EyeOffIcon, Plus, Send } from "lucide-react";
+import { Bell, EyeIcon, EyeOffIcon, Headset, Plus, Send } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import Preloader from "components/preloader";
@@ -723,6 +723,7 @@ export default function UserDashboard() {
             <div className="pointer-events-none absolute -right-20 top-32 h-[220px] w-[220px] rounded-full bg-[#F67237] opacity-20 blur-[80px]" />
 
             <div className="z-10 mx-auto w-full max-w-6xl px-4 py-6 sm:px-6 sm:py-8 lg:px-10 lg:py-10">
+              
                 {/* Header */}
                 <div className="flex items-center gap-3">
                     <Link
@@ -731,18 +732,30 @@ export default function UserDashboard() {
                     >
                         {`${dashboard.firstName?.[0] ?? "U"}${dashboard.lastName?.[0] ?? ""}`}
                     </Link>
+
                     <div className="min-w-0 flex-1">
                         <p className="text-xs text-[#C9A892]">Welcome</p>
-                        <p className=" font-serif text-xl font-semibold italic text-white">
+                        {/* CHANGED: smaller name (text-xl -> text-base), cut off with "..." if it is very long */}
+                        <p className="truncate font-serif text-base font-semibold italic text-white sm:text-lg">
                             {dashboard.firstName}
                         </p>
                     </div>
+
+                    {/* NEW: support (headset) button, next to the bell. Change the href to your support page */}
+                    <button
+                        // href="/Contact"
+                        aria-label="Customer support"
+                        className="flex h-9 w-9 flex-none items-center justify-center rounded-full border border-[#4F3427] bg-[#2A1811] text-[#fbf3ec] transition hover:border-[#F67237]"
+                    >
+                        <Headset size={18} />
+                    </button>
+
                     {/* TODO: link to your notifications page when it exists. The dot shows only if the API sends unreadNotifications */}
                     <button
                         aria-label="Notifications"
-                        className="relative flex h-11 w-11 flex-none items-center justify-center rounded-full border border-[#4F3427] bg-[#2A1811]"
+                        className="relative flex h-9 w-9 flex-none items-center justify-center rounded-full border border-[#4F3427] bg-[#2A1811]"
                     >
-                        <Bell size={20} />
+                        <Bell size={18} />
                         {dashboard.unreadNotifications > 0 && (
                             <span className="absolute right-3 top-[11px] h-2 w-2 rounded-full bg-[#F67237]" />
                         )}
