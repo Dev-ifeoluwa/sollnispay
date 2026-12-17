@@ -302,8 +302,8 @@ export default function SolarPage() {
                     ))}
                 </section>
 
-                <p className="mt-8 text-center text-xs text-[#8f7768]">
-                    Questions? <Link href="/UserDashboard" className="text-[#ff7a3d]">Back to dashboard</Link>
+                <p className="mt-8 text-center mb-10 text-xs text-[#8f7768]">
+                    <Link href="/UserDashboard" className="text-[#ff7a3d]">Back to dashboard</Link>
                 </p>
             </div>
         </div>

@@ -351,7 +351,7 @@ export default function ReceiptPage() {
               </div>
 
               {/* ===== Action buttons (not in the image/PDF) ===== */}
-              <div className="print:hidden grid grid-cols-2 gap-3 px-[18px] pb-8">
+              <div className="print:hidden grid grid-cols-2 mb-10 gap-3 px-[18px] pb-8">
                 <button
                   onClick={share}
                   // disabled={sharing}

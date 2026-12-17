@@ -213,11 +213,11 @@ export default function VirtualCardLandingPage() {
         </div>
 
         {/* call to action: sticks to the bottom of the page */}
-        <div className="sticky bottom-0 z-40 -mx-4 border-t border-white/5 bg-[#1a0f0a] px-4 pb-5 pt-4">
+        <div className="sticky bottom-0 z-40 -mx-4 mb-3 bg-[#1a0f0a] px-4 pb-5 pt-4">
           <div className="mx-auto w-full max-w-xl">
             <button
               onClick={() => router.push(VERIFY_ROUTE)}
-              className="w-full rounded-xl bg-orange-500 py-3.5 font-semibold text-black transition active:scale-[0.98]"
+              className="w-full rounded-xl bg-orange-500 mb-10 py-3.5 font-semibold text-black transition active:scale-[0.98]"
             >
               Get your card
             </button>

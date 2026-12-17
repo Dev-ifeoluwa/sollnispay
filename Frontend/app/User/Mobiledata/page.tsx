@@ -287,11 +287,11 @@ export default function MobileDataTopup() {
 
     return (
         <>
-            {!ready && (
+            {/* {!ready && (
                 <div>
                     <Preloader />
                 </div>
-            )}
+            )} */}
                 <div className="relative min-h-screen overflow-hidden bg-[linear-gradient(180deg,#1a0f0a_0%,#0e0704_40%,#0a0503_100%)]">
                     <div className="pointer-events-none absolute -top-16 left-1/2 -translate-x-1/2 w-72 h-72 rounded-full bg-[#ff7a3d]/25 blur-2xl" />
 
