@@ -123,7 +123,7 @@ export default function TransactionPage() {
                         </p>
 
                         {visibleCount < filtered.length && (
-                            <div className="mt-4 flex justify-center">
+                            <div className="mt-4 flex mb-10 justify-center">
                                 <button
                                     onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}
                                     className="rounded-xl px-6 py-3 font-bold text-sm text-[#fbf3ec] bg-white/[0.06] border border-white/15 backdrop-blur"
