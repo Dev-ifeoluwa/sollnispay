@@ -35,7 +35,7 @@ import {
     },
      {
       icon: Monitor,
-      Name: "TV",
+      Name: "Tv",
       // href: "",
       href: "/User/Tvsubscription",
       // comingSoon: true,
@@ -43,7 +43,7 @@ import {
     {
       icon: WalletCards,
       // icon: IdCard,
-      Name: "Virtual card",
+      Name: "V-card",
       href: "/User/Card",
       // comingSoon: true,
     },
