@@ -723,7 +723,7 @@ export default function UserDashboard() {
             <div className="pointer-events-none absolute -right-20 top-32 h-[220px] w-[220px] rounded-full bg-[#F67237] opacity-20 blur-[80px]" />
 
             <div className="z-10 mx-auto w-full max-w-6xl px-4 py-6 sm:px-6 sm:py-8 lg:px-10 lg:py-10">
-              
+
                 {/* Header */}
                 <div className="flex items-center gap-3">
                     <Link
@@ -904,8 +904,10 @@ export default function UserDashboard() {
                 {/* Recent transactions (one row), ABOVE pay bills */}
                 <div className="mt-4 rounded-3xl border border-[#4F3427] bg-[#2A1811] px-4 pb-1 pt-4">
                     <div className="flex items-center justify-between">
-                        <h4 className="font-serif text-sm md:text-md text-[19px] font-semibold italic text-[#fbf3ec]">Recent transactions</h4>
-                        <Link href="/User/Transactions" className="whitespace-nowrap text-[13px] font-semibold text-[#F67237]">
+                        <h4 className="font-serif text-[15px] font-semibold italic text-[#fbf3ec] sm:text-[19px]">
+                            Recent transactions
+                        </h4>
+                        <Link href="/User/Transactions" className="whitespace-nowrap text-xs font-semibold text-[#F67237] sm:text-[13px]">
                             View all
                         </Link>
                     </div>
