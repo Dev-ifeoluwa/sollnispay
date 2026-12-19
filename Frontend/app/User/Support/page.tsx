@@ -146,7 +146,7 @@ export default function SupportChat() {
                     </span>
                     <div className="min-w-0">
                         <h1 className="truncate font-serif text-base font-semibold italic">Customer care</h1>
-                        <p className="text-xs text-[#C9A892]">Automated assistant (demo)</p>
+                        <p className="text-xs text-[#C9A892]">Automated assistant</p>
                     </div>
                 </div>
             </header>
@@ -216,7 +216,7 @@ export default function SupportChat() {
                             maxLength={300}
                             autoComplete="off"
                             placeholder="Type your message"
-                            className="min-w-0 flex-1 rounded-full border border-white/10 bg-white/[0.05] px-4 py-3 text-sm text-[#fbf3ec] outline-none placeholder:text-[#8f7768] focus:border-[#F67237] focus:ring-2 focus:ring-[#F67237]/30"
+                            className="min-w-0 flex-1 rounded-full border border-white/10 bg-white/[0.05] px-4 py-3 text-sm text-[#fbf3ec] outline-none placeholder:text-[#8f7768] focus:border-[#F67237]"
                         />
                         <button
                             type="submit"
