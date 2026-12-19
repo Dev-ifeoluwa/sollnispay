@@ -130,3 +130,10 @@ export function parsePlan(name: string): { network: string; validity: string | n
   const m = n.match(/-\s*([^-]+)$/);
   return { network, validity: m ? m[1].trim() : null };
 }
+
+
+export function parseSabussPlan(name: string): { network: string; validity: string | null } | null {
+  const parsed = parsePlan(name);
+  if (!parsed) return null;
+  return { network: parsed.network, validity: extractValidity(name) ?? parsed.validity };
+}

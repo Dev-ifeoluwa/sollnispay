@@ -25,9 +25,12 @@ import { AdminTransactionsService } from './admin-transactions.service';
 import { AdminTransactionsController } from './admin-transactions.controller';
 import { AdminStatsService } from './admin-stats.service';
 import { AdminStatsController } from './admin-stats.controller';
+import { DataModule } from 'src/data/data.module';
+import { AdminProvidersController } from './admin-providers.controller';
+import { AdminProvidersService } from './admin-providers.service';
 
 @Module({
-  imports: [
+  imports: [DataModule,
     ThrottlerModule.forRoot([{ ttl: 60000, limit: 60 }]),
     JwtModule.registerAsync({
       useFactory: () => {
@@ -36,8 +39,8 @@ import { AdminStatsController } from './admin-stats.controller';
       },
     }),
   ],
-  controllers: [AdminAuthController, AdminTransactionsController, AdminStatsController],
-  providers: [AdminAuthService, AdminJwtGuard, PrismaService, AuditService, AdminTransactionsService, AdminStatsService],
+  controllers: [AdminAuthController, AdminTransactionsController, AdminStatsController, AdminProvidersController],
+  providers: [AdminAuthService, AdminJwtGuard, PrismaService, AuditService, AdminTransactionsService, AdminStatsService, AdminProvidersService],
   exports: [AdminJwtGuard, JwtModule],
 })
 export class AdminModule {}

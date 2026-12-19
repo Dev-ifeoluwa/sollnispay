@@ -70,7 +70,7 @@ export const CREDIT_TYPES: string[] = ["WALLET_FUNDING", "TRANSFER_RECEIVED"];
 
 export const STATUSES: string[] = ["SUCCESS", "PENDING", "FAILED", "REVERSED"];
 export const TX_TYPES: string[] = Object.keys(TYPE_LABELS);
-export const PROVIDERS: string[] = ["VTPASS", "INTERNAL", "PAYSTACK", "CLUBKONNECT", "SABUSS"];
+export const PROVIDERS: string[] = ["VTPASS", "INTERNAL", "PAYSTACK", "CLUBKONNECT", "SABUSS", "YANGAPLUG"];
 
 export const statusLabel = (s: string) => s.charAt(0) + s.slice(1).toLowerCase();
 

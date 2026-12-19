@@ -89,6 +89,13 @@ model TotalUser {
   cards                Card[]
 }
 
+model AppSetting {
+  key       String   @id
+  value     String
+  updatedAt DateTime @updatedAt
+  updatedBy Int?
+}
+
 model Wallet {
   id        Int       @id @default(autoincrement())
   userId    Int       @unique

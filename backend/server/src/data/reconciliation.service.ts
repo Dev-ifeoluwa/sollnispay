@@ -71,7 +71,7 @@ export class ReconciliationService {
       const cutoff = new Date(Date.now() - 3 * 60 * 1000);
       const stale = await this.prisma.transaction.findMany({
         where: {
-          provider: 'YANGAPLUG',
+          provider: { in: ['SABUSS', 'YANGAPLUG'] },
           status: 'PENDING',
           createdAt: { lt: cutoff },
           providerRef: { not: null },
