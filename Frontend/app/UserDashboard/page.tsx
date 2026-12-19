@@ -202,7 +202,7 @@ export default function UserDashboard() {
     }, [dashboard, safeIndex, wallets.length, touching, hovered, focused, tabHidden, reduceMotion]);
 
     const handleNotification = () => {
-        router.push("/User/Notifications")
+        router.push("/User/Notification")
     }
 
     if (!dashboard) {
