@@ -269,7 +269,9 @@ export default function UserDashboard() {
                 </div>
 
                 {/* Balance card */}
-                <div className="relative mt-5 overflow-hidden rounded-[26px] border border-[#4F3427] bg-[linear-gradient(135deg,#5A301D_0%,#321C14_55%,#271911_100%)] p-[18px]">
+                {/* border border-[#4F3427] */}
+                {/* border border-[#4F3427] */}
+                <div className="relative mt-5 overflow-hidden rounded-[26px]  bg-[linear-gradient(135deg,#5A301D_0%,#321C14_55%,#271911_100%)] p-[18px]">
                     {/* dotted pattern */}
                     <div className="pointer-events-none absolute inset-0 [background-image:radial-gradient(circle,rgba(255,255,255,.09)_1px,transparent_1.2px)] [background-size:14px_14px]" />
                     {/* rings */}
@@ -329,7 +331,7 @@ export default function UserDashboard() {
                                             aria-hidden={i !== safeIndex}
                                             className="w-full shrink-0"
                                         >
-                                            <span className="inline-flex h-7 items-center rounded-full border border-[#4F3427] bg-white/10 px-3 text-xs font-semibold">
+                                            <span className="inline-flex h-7 items-center rounded-full  bg-white/10 px-3 text-xs font-semibold">
                                                 {meta.symbol} {meta.label}
                                             </span>
 
