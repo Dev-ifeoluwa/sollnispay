@@ -340,7 +340,7 @@ export default function UserDashboard() {
                                             <div className="mt-1.5 flex items-center gap-2">
                                                 <span className="font-serif text-lg text-[#F4B860]">{meta.symbol}</span>
                                                 <span
-                                                    className={`font-serif text-[34px] font-bold leading-none sm:text-[38px] ${!showBalance ? "blur-[8px]" : ""
+                                                    className={`font-serif text-[30px] font-bold leading-none sm:text-[38px] ${!showBalance ? "blur-[8px]" : ""
                                                         }`}
                                                 >
                                                     {money(w.balance)}
