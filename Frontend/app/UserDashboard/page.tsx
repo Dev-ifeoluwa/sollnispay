@@ -205,6 +205,10 @@ export default function UserDashboard() {
         router.push("/User/Notification")
     }
 
+    const handleSupport = () => {
+        router.push("/User/Support")
+    }
+
     if (!dashboard) {
         return (
             <div>
@@ -244,6 +248,7 @@ export default function UserDashboard() {
                     {/* NEW: support (headset) button, next to the bell. Change the href to your support page */}
                     <button
                         // href="/Contact"
+                        onClick={handleSupport}
                         aria-label="Customer support"
                         className="flex h-9 w-9 flex-none items-center justify-center rounded-full border border-[#4F3427] bg-[#2A1811] text-[#fbf3ec] transition hover:border-[#F67237]"
                     >
