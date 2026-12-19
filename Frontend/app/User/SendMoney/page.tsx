@@ -24,7 +24,7 @@ const naira = (n: number) =>
 const inputCls =
     "w-full rounded-xl bg-[#26140c] border border-white/10 px-4 py-3 text-sm text-[#fbf3ec] placeholder:text-[#8f7768] outline-none focus:border-[#ff7a3d] transition";
 const primaryBtn =
-    "w-full flex items-center justify-center gap-2 rounded-xl px-4 py-3.5 font-bold text-sm text-[#1a0d05] bg-gradient-to-br from-[#ff7a3d] to-[#c1440e] shadow-lg shadow-orange-900/40 disabled:opacity-40 disabled:cursor-not-allowed";
+    "w-full flex items-center mb-15 justify-center gap-2 rounded-xl px-4 py-3.5 font-bold text-sm text-[#1a0d05] bg-gradient-to-br from-[#ff7a3d] to-[#c1440e] shadow-lg shadow-orange-900/40 disabled:opacity-40 disabled:cursor-not-allowed";
 const ghostBtn =
     "w-full flex items-center justify-center gap-2 rounded-xl px-4 py-3.5 font-bold text-sm text-[#fbf3ec] bg-white/[0.06] border border-white/15";
 

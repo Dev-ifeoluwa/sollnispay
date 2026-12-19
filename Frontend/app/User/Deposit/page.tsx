@@ -182,7 +182,7 @@ export default function FundWalletPage() {
                                             
                                         </div>
                                         <div className="flex justify-center items-center gap-3 flex-1">
-                                            <p className="text-3xl font-bold text-[#fbf3ec] tracking-wide">
+                                            <p className="text-2xl font-bold text-[#fbf3ec] tracking-wide">
                                                 {dashboard.accountNumber}
                                             </p>
                                             <button
