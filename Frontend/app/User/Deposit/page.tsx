@@ -13,7 +13,7 @@ import {
 import { useRouter } from "next/navigation";
 import Preloader from "components/preloader";
 
-const QUICK_AMOUNTS = [1000, 5000, 10000, 25000];
+const QUICK_AMOUNTS = [1000, 5000, 10000];
 
 const PAYMENT_METHODS = [
     { id: "card", label: "Debit card", sub: "Instant funding", icon: CreditCard },
@@ -196,11 +196,11 @@ export default function FundWalletPage() {
                                     <div className="flex items-center justify-between gap-3">
                                         <div>
                                         <p className="text-[11px] text-[#8f7768]">Account name</p>
-                                        <p className="text-sm font-light lowercase text-[#fbf3ec]">{dashboard.accountName}</p>
+                                        <p className="text-[11px] font-light lowercase text-[#fbf3ec]">{dashboard.accountName}</p>
                                     </div>
                                     <div>
                                         <p className="text-[11px] text-[#8f7768]">Bank name</p>
-                                        <p className="text-sm font-light lowercase text-[#fbf3ec]">{dashboard.bankName}</p>
+                                        <p className="text-[11px] font-light lowercase text-[#fbf3ec]">{dashboard.bankName}</p>
                                     </div>
                                     </div>
                                 </div>
