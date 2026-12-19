@@ -232,7 +232,7 @@ export default function SupportChat() {
                     <button
                         type="button"
                         onClick={() => toast("Chatting with an agent is coming soon.")}
-                        className="mx-auto mt-3 mb-15 flex items-center gap-1.5 text-xs font-semibold text-[#F67237] hover:text-[#ff9a5c]"
+                        className="mx-auto mt-4 mb-15 flex items-center gap-1.5 text-xs font-semibold text-[#F67237] hover:text-[#ff9a5c]"
                     >
                         <Headset size={14} />
                         Chat with an agent
