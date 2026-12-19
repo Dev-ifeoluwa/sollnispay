@@ -349,7 +349,7 @@ export default function UserDashboard() {
                                                     onClick={toggleBalance}
                                                     tabIndex={tab}
                                                     aria-label={showBalance ? "Hide balance" : "Show balance"}
-                                                    className="ml-1 flex h-8 w-8 flex-none items-center justify-center rounded-full border border-[#4F3427] bg-white/10 text-[#C9A892] transition hover:text-white"
+                                                    className="ml-1 flex h-8 w-8 flex-none items-center justify-center rounded-full bg-white/10 text-[#C9A892] transition hover:text-white"
                                                 >
                                                     {showBalance ? <EyeOffIcon size={15} /> : <EyeIcon size={15} />}
                                                 </button>
