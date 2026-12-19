@@ -216,7 +216,7 @@ export default function SupportChat() {
                             maxLength={300}
                             autoComplete="off"
                             placeholder="Type your message"
-                            className="min-w-0 flex-1 rounded-full border border-white/10 bg-white/[0.05] px-4 py-3 text-sm text-[#fbf3ec] outline-none placeholder:text-[#8f7768] focus:border-[#F67237]"
+                            className="min-w-0 flex-1 rounded-full border border-white/10 bg-white/[0.05] px-4 py-3 text-sm text-[#fbf3ec] outline-none placeholder:text-[#8f7768]"
                         />
                         <button
                             type="submit"
