@@ -410,7 +410,7 @@ export default function UserDashboard() {
                 </div>
 
                 {/* Recent transactions (one row), ABOVE pay bills */}
-                <div className="mt-4 rounded-3xl border border-[#4F3427] bg-[#2A1811] px-4 pb-1 pt-4">
+                <div className="mt-4 rounded-3xl  bg-[#2A1811] px-4 pb-1 pt-4">
                     <div className="flex items-center justify-between">
                         <h4 className="font-serif text-[15px] font-semibold italic text-[#fbf3ec] sm:text-[19px]">
                             Recent transactions
@@ -436,7 +436,7 @@ export default function UserDashboard() {
                 </div>
 
                 {/* This week */}
-                <div className="mt-6 rounded-3xl border border-[#4F3427] bg-[#2A1811] p-4">
+                <div className="mt-6 rounded-3xl  bg-[#2A1811] p-4">
                     <div className="flex items-center justify-between">
                         <h4 className="font-serif text-[15px] font-semibold italic text-[#fbf3ec] sm:text-[19px]">This week</h4>
                         <span className="whitespace-nowrap text-xs font-semibold text-[#F67237] sm:text-[13px]">₦{money(weekTotal)}</span>

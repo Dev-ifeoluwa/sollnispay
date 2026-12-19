@@ -150,7 +150,7 @@ export default function AccountProductCard({ limit }: { limit?: number }) {
             href={href}
             key={Name}
             onClick={(e) => handleClick(e, comingSoon)}
-            className="relative flex h-[84px] flex-col items-center justify-center gap-2 rounded-[20px] border border-[#4F3427] bg-[#2A1811] text-center text-xs font-semibold text-[#fbf3ec] transition hover:border-[#F67237]"
+            className="relative flex h-[84px] flex-col items-center justify-center gap-2 rounded-[20px]  bg-[#2A1811] text-center text-xs font-semibold text-[#fbf3ec] transition hover:border-[#F67237]"
           >
             {comingSoon && <span className="absolute right-2 top-2 h-1.5 w-1.5 rounded-full bg-[#F67237]" />}
             <span className="flex h-10 w-10 items-center justify-center rounded-[13px] bg-[#3D2418] text-[#F67237]">
