@@ -432,7 +432,7 @@ export default function UserDashboard() {
 
                 {/* Pay bills */}
                 <div className="mt-6">
-                    <AccountProductCard limit={4} />
+                    <AccountProductCard limit={8} />
                 </div>
 
                 {/* This week */}

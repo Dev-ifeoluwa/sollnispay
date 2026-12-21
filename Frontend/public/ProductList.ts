@@ -13,7 +13,9 @@ import {
     Monitor,
     LoaderIcon,
     IdCard,
-    ShoppingBag
+    ShoppingBag,
+    CurrencyIcon,
+    Banknote
   } from "lucide-react";
 
 
@@ -41,19 +43,21 @@ import {
       // comingSoon: true,
     },
     {
-      icon: WalletCards,
+      icon: Banknote,
+      // icon: WalletCards,
       // icon: IdCard,
       Name: "V-card",
       href: "/User/Card",
       // comingSoon: true,
     },
-    // {
-    //   icon: BookIcon,
-    //   Name: "Education",
-    //   href: "",
-    //   // href: "/User/Betting",
-    //   comingSoon: true,
-    // },
+    {
+      icon: CurrencyIcon,
+      // icon: BookIcon,
+      Name: "A-2-cash",
+      href: "",
+      // href: "/User/Betting",
+      comingSoon: true,
+    },
     {
       icon: IdCard,
       Name: "Gift card",
@@ -68,13 +72,13 @@ import {
       // href: "/User/Convertmoney",
       comingSoon: true,  
     },
-    // {
-    //   icon: Gamepad2,
-    //   Name: "Betting",
-    //   href: "",
-    //   // href: "/User/Betting",
-    //   comingSoon: true,
-    // },
+    {
+      icon: Gamepad2,
+      Name: "Betting",
+      href: "",
+      // href: "/User/Betting",
+      comingSoon: true,
+    },
    
     // {
     //   icon: LoaderIcon,
