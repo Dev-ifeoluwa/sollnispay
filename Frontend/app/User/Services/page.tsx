@@ -8,7 +8,7 @@ import { useMemo, useState, type ReactNode } from "react";
  * All Services page  ->  app/User/Services/page.tsx
  *
  * To wire a service later, just set its `href` below.
- * Services with no href show a "Soon" tag and don't navigate.
+ * Services with no href show a dot and don't navigate.
  */
 
 type Service = {
@@ -71,20 +71,20 @@ const SERVICES: Service[] = [
       </svg>
     ),
   },
-  {
-    id: "airtime-to-cash",
-    name: "Airtime to Cash",
-    description: "Convert airtime to naira",
-    href: undefined,
-    icon: (
-      <svg {...iconProps}>
-        <path d="M17 3l4 4-4 4" />
-        <path d="M21 7H8a5 5 0 00-5 5" />
-        <path d="M7 21l-4-4 4-4" />
-        <path d="M3 17h13a5 5 0 005-5" />
-      </svg>
-    ),
-  },
+  // {
+  //   id: "airtime-to-cash",
+  //   name: "Airtime to Cash",
+  //   description: "Convert airtime to naira",
+  //   href: undefined,
+  //   icon: (
+  //     <svg {...iconProps}>
+  //       <path d="M17 3l4 4-4 4" />
+  //       <path d="M21 7H8a5 5 0 00-5 5" />
+  //       <path d="M7 21l-4-4 4-4" />
+  //       <path d="M3 17h13a5 5 0 005-5" />
+  //     </svg>
+  //   ),
+  // },
   {
     id: "print-recharge-card",
     name: "Print Card",
@@ -181,35 +181,24 @@ export default function AllServicesPage() {
           />
         </div>
 
-        {/* Grid */}
+        {/* Grid: same tiles as the Pay bills section on the dashboard */}
         {results.length > 0 ? (
-          <ul className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3">
+          <ul className="mt-6 grid grid-cols-4 gap-2.5">
             {results.map((s) => {
               const ready = Boolean(s.href);
-              const card = (
+              const tile = (
                 <div
-                  className={`relative flex h-full flex-col gap-3 rounded-2xl border p-4 transition ${
-                    ready
-                      ? "border border-white/[0.08] bg-[#26140c] hover:border-[#d9a45b]/60 hover:bg-[#2d1f16]"
-                      : "border-[#2e2018] bg-[#26140c] opacity-80"
+                  className={`relative flex h-[84px] flex-col items-center justify-center gap-2 rounded-[20px] bg-[#2A1811] text-center text-xs font-semibold text-[#fbf3ec] transition ${
+                    ready ? "hover:bg-[#32201a]" : ""
                   }`}
-                  >
-                  <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#ff7a3d]/15 text-[#ff7a3d]">
+                >
+                  {!ready && (
+                    <span className="absolute right-2 top-2 h-1.5 w-1.5 rounded-full bg-[#F67237]" />
+                  )}
+                  <span className="flex h-9 w-9 items-center justify-center rounded-[13px] bg-[#3D2418] text-[#F67237] [&_svg]:h-4 [&_svg]:w-4">
                     {s.icon}
                   </span>
-                  <span>
-                    <span className="block text-sm font-semibold leading-snug">
-                      {s.name}
-                    </span>
-                    {/* <span className="mt-1 block text-xs leading-snug text-[#a8927f]">
-                      {s.description}
-                    </span> */}
-                  </span>
-                  {!ready && (
-                    <span className="absolute right-3 top-3 rounded-full bg-[#3a2a20] px-2 py-0.5 text-[10px] font-medium text-[#d9a45b]">
-                      Soon
-                    </span>
-                  )}
+                  <span className="max-w-full truncate px-1">{s.name}</span>
                 </div>
               );
 
@@ -218,13 +207,13 @@ export default function AllServicesPage() {
                   {ready ? (
                     <Link
                       href={s.href!}
-                      className="block h-full rounded-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d9a45b]"
+                      className="block h-full rounded-[20px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d9a45b]"
                     >
-                      {card}
+                      {tile}
                     </Link>
                   ) : (
                     <div aria-disabled="true" className="h-full cursor-not-allowed">
-                      {card}
+                      {tile}
                     </div>
                   )}
                 </li>
