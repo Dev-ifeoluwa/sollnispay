@@ -5,7 +5,8 @@ import { useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
 
 const CREATION_FEE_USD = 6;
-const VERIFY_ROUTE = '/User/Card/Verify'; // change if your verify page lives somewhere else
+const VERIFY_ROUTE = '/User/Card'; // change if your verify page lives somewhere else
+// const VERIFY_ROUTE = '/User/Card/Verify'; // change if your verify page lives somewhere else
 
 const NEEDS = [
   'Your BVN',
