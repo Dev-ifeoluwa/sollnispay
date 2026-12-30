@@ -108,6 +108,7 @@ model Wallet {
 model Transaction {
   id             Int               @id @default(autoincrement())
   amount         Float
+  costPrice      Float?
   type           TransactionType
   provider       Provider?
   providerRef    String?
@@ -119,6 +120,7 @@ model Transaction {
   dayPurchased   DateTime?
   itemsTime      DateTime?
   proofUrl       String?
+  
 
   approvedById   Int?
   createdAt      DateTime          @default(now())
@@ -146,6 +148,18 @@ model Service {
   updatedAt DateTime @updatedAt
 
   @@unique([provider, code])
+}
+
+
+
+model ApiFunding {
+  id         Int      @id @default(autoincrement())
+  provider   Provider
+  amountSent Float
+  fee        Float    @default(0)
+  source     String   @default("MANUAL")
+  adminId    Int?
+  createdAt  DateTime @default(now())
 }
 
 model Cardholder {

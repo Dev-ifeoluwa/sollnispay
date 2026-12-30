@@ -28,6 +28,8 @@ import { AdminStatsController } from './admin-stats.controller';
 import { DataModule } from 'src/data/data.module';
 import { AdminProvidersController } from './admin-providers.controller';
 import { AdminProvidersService } from './admin-providers.service';
+import { AdminFinanceService } from './admin-finance.service';
+import { AdminFinanceController } from './admin-finance.controller';
 
 @Module({
   imports: [DataModule,
@@ -39,8 +41,8 @@ import { AdminProvidersService } from './admin-providers.service';
       },
     }),
   ],
-  controllers: [AdminAuthController, AdminTransactionsController, AdminStatsController, AdminProvidersController],
-  providers: [AdminAuthService, AdminJwtGuard, PrismaService, AuditService, AdminTransactionsService, AdminStatsService, AdminProvidersService],
+  controllers: [AdminAuthController, AdminTransactionsController, AdminStatsController, AdminProvidersController, AdminFinanceController, AdminFinanceController],
+  providers: [AdminAuthService, AdminJwtGuard, PrismaService, AuditService, AdminTransactionsService, AdminStatsService, AdminProvidersService, AdminFinanceService, AdminFinanceService],
   exports: [AdminJwtGuard, JwtModule],
 })
 export class AdminModule {}

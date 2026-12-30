@@ -5,9 +5,10 @@ import { PinModule } from 'src/pin/pin.module';
 import { TransactionsModule } from 'src/transactions/transactions.module';
 import { AirtimeController } from './airtime.controller';
 import { AirtimeService } from './airtime.service';
+import { DataModule } from 'src/data/data.module';
 
 @Module({
-  imports: [YangaplugModule, PinModule, TransactionsModule],
+  imports: [YangaplugModule, PinModule, TransactionsModule, DataModule],
   controllers: [AirtimeController],
   providers: [AirtimeService, PrismaService],
 })

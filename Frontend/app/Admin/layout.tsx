@@ -13,6 +13,7 @@ import {
     Settings,
     ShieldCheck,
     Users,
+    Wallet,
     X,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
@@ -27,6 +28,7 @@ const NAV_GROUPS: { title: string; items: NavItem[] }[] = [
         items: [
             { href: "/Admin", label: "Overview", icon: LayoutDashboard, exact: true },
             { href: "/Admin/Transactions", label: "Transactions", icon: ArrowLeftRight },
+            { href: "/Admin/Finance", label: "Finance", icon: Wallet }, 
             { href: "/Admin/Users", label: "Customers", icon: Users, soon: true },
         ],
     },
