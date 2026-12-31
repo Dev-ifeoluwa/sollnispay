@@ -29,7 +29,8 @@ const NAV_GROUPS: { title: string; items: NavItem[] }[] = [
             { href: "/Admin", label: "Overview", icon: LayoutDashboard, exact: true },
             { href: "/Admin/Transactions", label: "Transactions", icon: ArrowLeftRight },
             { href: "/Admin/Finance", label: "Finance", icon: Wallet }, 
-            { href: "/Admin/Users", label: "Customers", icon: Users, soon: true },
+            { href: "/Admin/Customers", label: "Customers", icon: Users },
+            // , soon: true
         ],
     },
     {
